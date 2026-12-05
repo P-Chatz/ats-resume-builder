@@ -69,6 +69,8 @@ ATS Resume Builder relies on these excellent open-source libraries:
 * **[PapaParse](https://www.papaparse.com/)** - For robust, asynchronous CSV parsing.
 * **[@react-pdf/renderer](https://react-pdf.org/)** - For declarative PDF generation and live previewing.
 
+*This project is built with AI assistance.*
+
 ---
 
 *Disclaimer: This project is an independent open-source utility and is not affiliated with, endorsed, or sponsored by LinkedIn Corporation.*
